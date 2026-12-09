@@ -54,7 +54,7 @@ BOT_TOKEN                 // token del bot, de @BotFather
 CHAT_ID                   // chat del cuidador
 ```
 
-No subas tus credenciales al repositorio.
+Nunca subas tus credenciales al repositorio.
 
 ## Comunicación Tiva ↔ ESP32
 
