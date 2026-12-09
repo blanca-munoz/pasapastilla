@@ -4,7 +4,7 @@ Pastillero de pared automático. A la hora de cada toma gira una ruleta de 21 ca
 
 Proyecto de la asignatura Sistemas Electrónicos para la Automatización (Grado en Ingeniería Electrónica, Robótica y Mecatrónica, Universidad de Sevilla, 2026).
 
-Autoras: Blanca Muñoz y Luna Roses Martos.
+Autoras: Blanca Muñoz y Luna Roses.
 
 ## Funciones
 
