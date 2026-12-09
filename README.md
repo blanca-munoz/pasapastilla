@@ -69,3 +69,7 @@ Texto a 115200 baudios, 8N1, un mensaje por línea:
 | Tiva → ESP32 | `TG:<texto>` | mensaje para Telegram (`\|` = salto de línea) |
 
 En el bot, el cuidador puede escribir `stock` (cuántas pastillas quedan) o `estado` (próxima toma y resumen de la semana).
+
+## Licencia
+
+MIT, salvo `ft800_TIVA.c`, `FT800_TIVA.h` y `driverlib2.h`, que proceden del material de la asignatura (basado en el código de ejemplo de FTDI) y conservan sus condiciones originales.
